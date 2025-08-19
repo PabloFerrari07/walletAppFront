@@ -1,12 +1,28 @@
-# React + Vite
+# 💳 Frontend - Billetera Virtual
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este es el **frontend** del proyecto **Billetera Virtual**, desarrollado con **React**, **Axios** y **Tailwind CSS**.  
+La aplicación permite a los usuarios gestionar su saldo, registrar gastos, consultar un historial detallado de movimientos y visualizar resúmenes con soporte para conversión de monedas mediante una API externa.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Características principales
 
-## Expanding the ESLint configuration
+- Autenticación con **JWT** (integrado con el backend en .NET Core).
+- Gestión de usuarios: registro e inicio de sesión.
+- Visualización del **saldo disponible** en múltiples monedas.
+- **CRUD de gastos**: agregar, editar y eliminar registros.
+- Resumen gráfico con porcentaje de saldo restante.
+- Validación de formularios desde el backend y frontend.
+- Interfaz moderna con **Tailwind CSS**.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tecnologías utilizadas
+
+- [React](https://reactjs.org/)  
+- [Axios](https://axios-http.com/)  
+- [Tailwind CSS](https://tailwindcss.com/)  
+- [Recharts](https://recharts.org/) (para gráficos)  
+- [Framer Motion](https://www.framer.com/motion/) (animaciones)
+
+
